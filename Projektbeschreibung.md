@@ -1,0 +1,17 @@
+# Willkommen auf unserem Wiki Womo LIN
+![Pixabay ](https://cdn.pixabay.com/photo/2013/07/13/14/07/mobile-home-162160_960_720.png)
+# Allgemeines
+Das Projekt stellt eine universelle Platform für Wohnmobile und weitere Anwendungen zur Verfügung. Herzstück des Projektes ist die Main Unit, eine Leiterplatte mit einer Vielzahl an Anschlussmöglichkeiten, rund um das Wohnmobil. Diese Main Unit wird durch eine Display Unit ergänzt, welche in das Wohnmobil verbaut wird. 
+
+Ergänzend zu dem Display gibt es aber auch wietere Möglichkeiten der Steuerung z.B. über Smartphone.
+
+# Hintergründe
+Im Wohnmobil gibt es ein Vielzahl an Geräten. Jedes Gerät verfügt über eine eigene Bedieneinheit. Ziel dieses Projektes ist es, diese Geräte in einer Steuererung zusammen zu fassen. 
+
+# Anwendungen
+Das folgende Bild zeigt die vielen Anwendungen die mit Womo LIN, rund um das Wohnmobil, möglich sind.
+![Anwendungen Womo LIN](https://github.com/muccc/Womo_LIN/blob/master/Doc/freeplan/system_applikationen_v1.0.png) 
+
+# Benutzerschnittstellen
+Das folgende Bild zeigt die vielseiten Benutzerschnittstellen.
+![Benutzerschnittstellen Womo LIN](https://github.com/muccc/Womo_LIN/blob/master/Doc/freeplan/system_benutzerschnittstellen_v1.0.png)
