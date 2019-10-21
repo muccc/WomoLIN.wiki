@@ -50,17 +50,17 @@ Die Verwendung von XML stellt eine moderne und flexible Lösung dar, die rein te
 
 Im folgenden ist jeweils ein Beispiel für ein Signal und für eine Unit dargestellt:
 
-<signal>
-   <type>onoff</type>
-   <name>light_onoff</name>
-   <description>Licht ein- und ausschalten</description>
-</signal>
+\<signal\>
+   \<type\>onoff\</type\>
+   \<name\>light_onoff\</name\>
+   \<description\>Licht ein- und ausschalten\</description\>
+\</signal\>
 
-<unit>
-   <name>relay_k1</name>
-   <open>
-         <signal>light_onoff</signal>
-         <value>on</value>
+\<unit>
+   \<name>relay_k1</name>
+   \<open>
+         \<signal>light_onoff</signal>
+         \<value>on</value>
    </open>
 	<close>
          <signal>light_onoff</signal>
