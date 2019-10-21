@@ -56,17 +56,17 @@ Im folgenden ist jeweils ein Beispiel für ein Signal und für eine Unit dargest
    \<description\>Licht ein- und ausschalten\</description\>
 \</signal\>
 
-\<unit>
-   \<name>relay_k1</name>
-   \<open>
-         \<signal>light_onoff</signal>
-         \<value>on</value>
-   </open>
-	<close>
-         <signal>light_onoff</signal>
-         <value>off</value>
-   </close>
-</units>
+\<unit\>
+   \<name\>relay_k1\</name\>
+   \<open\>
+         \<signal\>light_onoff\</signal\>
+         \<value\>on\</value\>
+   \</open\>
+	\<close\>
+         \<signal\>light_onoff\</signal\>
+         \<value\>off\</value\>
+   \</close\>
+\</units\>
 
 ### Erklärung des Beispiels für Licht an / aus:
 
