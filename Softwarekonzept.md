@@ -50,24 +50,24 @@ Die Verwendung von XML stellt eine moderne und flexible Lösung dar, die rein te
 
 Im folgenden ist jeweils ein Beispiel für ein Signal und für eine Unit dargestellt:
 
-\<signal\>
-   \<type\>onoff\</type\>
-   \<name\>light_onoff\</name\>
-   \<description\>Licht ein- und ausschalten\</description\>
-\</signal\>
-
-\<unit\>
-   \<name\>relay_k1\</name\>
-   \<open\>
-         \<signal\>light_onoff\</signal\>
-         \<value\>on\</value\>
-   \</open\>
-	\<close\>
-         \<signal\>light_onoff\</signal\>
-         \<value\>off\</value\>
-   \</close\>
-\</units\>
-
+\<signal\>  
+&nbsp;&nbsp;&nbsp;\<type\>onoff\</type\>  
+&nbsp;&nbsp;&nbsp;\<name\>light_onoff\</name\>  
+&nbsp;&nbsp;&nbsp;\<description\>Licht ein- und ausschalten\</description\>  
+\</signal\>  
+  
+\<unit\>  
+&nbsp;&nbsp;&nbsp;\<name\>relay_k1\</name\>  
+&nbsp;&nbsp;&nbsp;\<open\>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\<signal\>light_onoff\</signal\>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\<value\>on\</value\>  
+&nbsp;&nbsp;&nbsp;\</open\>  
+&nbsp;&nbsp;&nbsp;\<close\>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\<signal\>light_onoff\</signal\>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\<value\>off\</value\>  
+&nbsp;&nbsp;&nbsp;\</close\>  
+\</units\>  
+  
 ### Erklärung des Beispiels für Licht an / aus:
 
 Es gibt vordefinierte Signatypen im Sytem. Einer davon ist der Signaltyp "onoff". Wie der Name schon sagt, kann dieses Signal
