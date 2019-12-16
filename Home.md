@@ -9,7 +9,7 @@ Ergänzend zu dem Display gibt es aber auch wietere Möglichkeiten der Steuerung
 Im Wohnmobil gibt es eine Vielzahl an Geräten. Jedes Gerät verfügt über eine eigene Bedieneinheit. Ziel dieses Projektes ist es, diese Geräte in einer Steuererung zusammen zu fassen.
 
 # Initiator
-Die Idee des Projektes stammt von Jan Morawek (alias RfGuy) der seid vielen Jahren als aktiver Hardware Entwickler aktiv ist. 2019 ist dann Myron Franze (alias Norym) zu dem Projekt als Softwareentwickler dazu gekommen. 
+Die Idee des Projektes stammt von Jan Morawek (alias RfGuy) der seid vielen Jahren als aktiver Hardware Entwickler aktiv ist. Myron Franze (alias Norym) ist dann 2019 zu dem Projekt als Softwareentwickler dazu gekommen. 
 
 # Anwendungen
 Das folgende Bild zeigt die vielen Anwendungen die mit Womo LIN, rund um das Wohnmobil, möglich sind.
