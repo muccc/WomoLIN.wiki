@@ -51,6 +51,12 @@ In diesem Abschnitt zeigen wir Euch, wie Ihr bereits auf dem PC, in der Simulati
 
 Hier der Link auf die Videodokumentation von Myron:
 
+# Zusammenspiel WomoLIN Bibliothek und Hardware Firmware (Stand Dezember 2019)
+In diesem Kapitel zeigen wir das Zusammenspiel der WomoLIN Bibliothek und die Integration der Bibliothek in die Firmware einer Hardware. Das ganze erfolgt anhand des Basisprojektes.
+
+Hier der Link auf die Videodokumentation von Myron:
+
+
 # Firmware und Hardwareversion (Stand Dezember 2019)
 In diesem Abschnitt zeigen wir Euch, wie die Versionsverwaltung in dem Projekt erfolgt. 
 
