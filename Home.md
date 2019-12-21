@@ -14,7 +14,7 @@ Die Idee des Projektes stammt von Jan Morawek (alias RfGuy) der seid vielen Jahr
 # Weitere Informationsquellen zum Projekt:
 **YouTube WomoLIN Channel von Myron**
 
-TODO
+https://www.youtube.com/channel/UCAVuF0I4es9bE1MrUmdASAw/playlists
 
 **Telegram Gruppe** ( aktuelle Infos und direktem Austausch )
 
