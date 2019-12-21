@@ -50,12 +50,21 @@ Hier der Link auf die Videodokumentation von Myron:
 
 TODO
 
-# Basisprojekt kompilieren und auf PC als Simulation ausprobieren
+# Basisprojekt kompilieren
+In diesem Abschnitt zeigen wir Euch, wie Ihr die Basissoftware im Docker kompilieren könnt. 
+
+Hier der Link auf die Videodokumentation von Myron:
+
+https://youtu.be/4A8U0Fl3AT0
+
+# Basisprojekt als Simulation ausprobieren
 In diesem Abschnitt zeigen wir Euch, wie Ihr bereits auf dem PC, in der Simulation, Dinge ausprobieren könnt. 
 
 Hier der Link auf die Videodokumentation von Myron:
 
 TODO
+
+
 
 # Zusammenspiel WomoLIN Bibliothek und Hardware Firmware (Stand Dezember 2019)
 In diesem Kapitel zeigen wir das Zusammenspiel der WomoLIN Bibliothek und die Integration der Bibliothek in die Firmware einer Hardware. Das ganze erfolgt anhand des Basisprojektes.
