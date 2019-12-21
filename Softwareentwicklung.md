@@ -38,10 +38,21 @@ Für das Clonen benötigt Ihr folgenden Download Link:
 
 https://github.com/muccc/WomoLIN.git
 
-Hier der Link auf die Videodokumentation:
+Hier der Link auf die Videodokumentation von Myron:
 
 
 # Vorstellung der Dockerfiles
 In diesem Abschnitt zeigen wir Euch die Anwendung der Dockerfiles im Projekt anhand von Beispielen.
 
-Hier der Link auf die Videodokumentation
+Hier der Link auf die Videodokumentation von Myron:
+
+# Basisprojekt kompilieren und auf PC als Simulation ausprobieren
+In diesem Abschnitt zeigen wir Euch, wie Ihr bereits auf dem PC, in der Simulation, Dinge ausprobieren könnt. 
+
+Hier der Link auf die Videodokumentation von Myron:
+
+# Firmware und Hardwareversion (Stand Dezember 2019)
+In diesem Abschnitt zeigen wir Euch, wie die Versionsverwaltung in dem Projekt erfolgt. 
+
+Hier der Link auf die Videodokumentation von Myron:
+
