@@ -11,6 +11,20 @@ Im Wohnmobil gibt es eine Vielzahl an Geräten. Jedes Gerät verfügt über eine
 # Initiator
 Die Idee des Projektes stammt von Jan Morawek (alias RfGuy) der seid vielen Jahren als aktiver Hardware Entwickler aktiv ist. Myron Franze (alias Norym) ist dann 2019 zu dem Projekt als Softwareentwickler dazu gekommen. 
 
+# Weitere Informationsquellen zum Projekt:
+**YouTube WomoLIN Channel von Myron**
+
+TODO
+
+**Telegram Gruppe** ( aktuelle Infos und direktem Austausch )
+
+https://t.me/womo_LIN
+
+**Wohnmobil Forum** ( das Projekt in der Praxis )
+
+TODO
+
+
 # Anwendungen
 Das folgende Bild zeigt die vielen Anwendungen die mit Womo LIN, rund um das Wohnmobil, möglich sind.
 ![Anwendungen Womo LIN](https://github.com/muccc/Womo_LIN/blob/master/Doc/freeplan/system_applikationen_v1.0.png) 
