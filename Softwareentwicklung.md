@@ -3,7 +3,9 @@ Auf dieser Seite beschreiben wir Euch die Software und die Entwicklungsumgebung.
 
 Die Software wird unter Linux kompiliert. Dafür haben wir eine entsprechende Entwicklungsumgebung vorgesehen, die mit Hilfe von Docker leicht verwendet werden kann.
  
-Selbstverständlich kann jeder Entwickler seine bevorzugte Entwicklungsumgebung (Windows, Mac, Linux, Eclipse, QT etc.) verwenden. Nur für die Intergration der Sourcen, muss die Software den Buildprozess im Docker erfolgreich bestehen.
+Selbstverständlich kann jeder Entwickler seine bevorzugte Entwicklungsumgebung (Windows, Mac, Linux, Eclipse, QT etc.) verwenden. 
+
+Nur für die Intergration der Sourcen, muss die Software den Buildprozess im Docker erfolgreich bestehen.
 
 # Docker Kompiler Umgebung / Versionen (Stand Dezember 2019)
 Die Versionen des Kompilers, cmake etc. sind im Dockerfile_gcc festgelegt und werden immer auf den neusten Stand hochgezogen.
