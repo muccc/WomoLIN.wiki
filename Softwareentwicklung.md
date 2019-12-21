@@ -15,6 +15,23 @@ Die Versionen des Kompilers, cmake etc. sind im Dockerfile_gcc festgelegt und we
 
 Die Kompilierung erfolgt mit Hilfe von CMake. Dort sind auch die entsprechenden Kompilereinstellungen zu finden.
 
+# Wichtige Links für alle die NICHT Linux als Basissytem haben
+Wenn Ihr nicht Linux (Ubuntu 18.04., Stand Dezember 2019) als Basissystem habt, sondern Windows oder OSx benötigt Ihr für unsere Umgebung ein Linux.
+Unser Vorschlag ist die Installation einer virtuellen Maschine auf Eurem System. Dazu könnt Ihr z.B. Virtual Box verwenden:
+
+https://www.virtualbox.org/wiki/Downloads
+
+Auf der Homepage von Virtual Box findet Ihr dann auch die Dokumentation. Aber auch im Internet gibt es unzählige Anleitungen und HowTos, wie Ihr Virtual Box auf Eurem System einrichten könnt.
+
+Ein passendes Linux Ubuntu Image findet Ihr z.B. unter:
+
+https://www.osboxes.org/ubuntu/
+
+und dort Ubuntu 18.04.3 Bionic Beaver:
+
+https://sourceforge.net/projects/osboxes/files/v/vb/55-U-u/18.04/18.04.3/18.04.3VB-64bit.7z/download
+
+
 # Erster Schritt: Vorstellung Git Repository und Softwarestruktur (Stand Dezember 2019)
 Hier zeigen wir Euch den ersten Schritt, das Clonen des Repositories und was Ihr beachten müsst. 
 Für das Clonen benötigt Ihr folgenden Download Link:
@@ -24,4 +41,7 @@ https://github.com/muccc/WomoLIN.git
 Hier der Link auf die Videodokumentation:
 
 
-# 
+# Vorstellung der Dockerfiles
+In diesem Abschnitt zeigen wir Euch die Anwendung der Dockerfiles im Projekt anhand von Beispielen.
+
+Hier der Link auf die Videodokumentation
