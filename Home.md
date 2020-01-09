@@ -24,6 +24,8 @@ https://t.me/womo_LIN
 
 https://www.wohnmobilforum.de/w-t139658.html
 
+**Wohnwagen Forum** ( das Projekt in der Praxis )
+https://wohnwagen-forum.de/index.php?thread/107002-projektvorstellung-open-source-steuerung-f%C3%BCr-freizeitfahrzeuge/
 
 # Anwendungen
 Das folgende Bild zeigt die vielen Anwendungen die mit Womo LIN, rund um das Wohnmobil, möglich sind.
