@@ -12,20 +12,20 @@ Im Wohnmobil gibt es eine Vielzahl an Geräten. Jedes Gerät verfügt über eine
 Die Idee des Projektes stammt von Jan Morawek (alias RfGuy) der seid vielen Jahren als aktiver Hardware Entwickler aktiv ist. Myron Franze (alias Norym) ist dann 2019 zu dem Projekt als Softwareentwickler dazu gekommen. 
 
 # Weitere Informationsquellen zum Projekt:
-**YouTube WomoLIN Channel von Myron**
 
-https://www.youtube.com/channel/UCAVuF0I4es9bE1MrUmdASAw/playlists
+**Videos**
 
-**Telegram Gruppe** ( aktuelle Infos und direktem Austausch )
+<a href="https://www.youtube.com/channel/UCAVuF0I4es9bE1MrUmdASAw/playlists" target="_blank">YouTube WomoLIN Channel von Myron</a>
 
-https://t.me/womo_LIN
+**Aktuelle Infos und direktem Austausch**
 
-**Wohnmobil Forum** ( das Projekt in der Praxis )
+<a href="https://t.me/womo_LIN" target="_blank">Telegram Gruppe</a>
 
-https://www.wohnmobilforum.de/w-t139658.html
+**Das Projekt in der Praxis**
 
-**Wohnwagen Forum** ( das Projekt in der Praxis )
-https://wohnwagen-forum.de/index.php?thread/107002-projektvorstellung-open-source-steuerung-f%C3%BCr-freizeitfahrzeuge/
+<a href="https://www.wohnmobilforum.de/w-t139658.html" target="_blank">Forum Wohnmobil</a>
+
+<a href="https://wohnwagen-forum.de/index.php?thread/107002-projektvorstellung-open-source-steuerung-f%C3%BCr-freizeitfahrzeuge/" target="_blank">Forum Wohnwagen</a>
 
 # Anwendungen
 Das folgende Bild zeigt die vielen Anwendungen die mit Womo LIN, rund um das Wohnmobil, möglich sind.
