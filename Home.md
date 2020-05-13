@@ -11,6 +11,11 @@ Im Wohnmobil gibt es eine Vielzahl an Geräten. Jedes Gerät verfügt über eine
 # Initiator
 Die Idee des Projektes stammt von Jan Morawek (alias RfGuy) der seid vielen Jahren als aktiver Hardware Entwickler aktiv ist. Myron Franze (alias Norym) ist dann 2019 zu dem Projekt als Softwareentwickler dazu gekommen. 
 
+# Bestellungen für Betatester bis ca. 20.5
+
+https://docs.google.com/forms/d/e/1FAIpQLScOSWKM_hHFBkmctAX2aLogXWAG9Oi38DblnWEdJOic41K4FQ/viewform
+
+
 # Weitere Informationsquellen zum Projekt:
 
 **Videos**
