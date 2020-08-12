@@ -3,7 +3,7 @@ Steckverbindersatz Womo-LIN Conrolboard V2.0
 
 Reichelt Bestellnummern:
 
-|DC In			        |1|	Artikel-Nr.: WAGO 734-204|	CAGE-CLAMP Federleiste, Mini, RM 3,81, 3-polig|
+|DC In			        |1|	Artikel-Nr.: WAGO 734-204|	CAGE-CLAMP Federleiste, Mini, RM 3,81, 4-polig|
 
 |High/Side SW - Extern Relais	|2|	Artikel-Nr.: WAGO 734-108|	CAGE-CLAMP Federleiste, Mini, RM 3,5, 8-pol|	
 
