@@ -9,5 +9,6 @@ Als erstes müsst Ihr das Board mit Spannung versorgen. Dies erfolgt über den S
 
 **Betriebsspannungs LED (rot)**
 Auf dem Board gibt es die LED D2, die direkt an die Spannung 3,3 Volt angeschlossen ist. Aus Stromersparungsgründen, ist die LED über eine Lötbrücke deaktiviert. Über die Lötbrücke JP1 kann die LED in Betrieb genommen werden. Wenn die Lötbrücke geschlossen wird, dann zeigt die LED eine gültige Betriebsspannung über die rote (die Farbe Rot ist an dieser Stelle NICHT als Fehler zu bewerten) LED an. 
+![Power LED](https://github.com/muccc/WomoLIN/blob/master/Doc/pics/controlboad_v2.0_powerled.jpg)
 
 
