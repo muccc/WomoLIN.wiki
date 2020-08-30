@@ -15,7 +15,7 @@ Auf dem Board gibt es die LED D2, die direkt an die Spannung 3,3 Volt angeschlos
 Für die Software steht eine Control LED auf dem Board zur Verfügung. Die Funktion der Control LED ist Firmware und wird auch in der Firmware Beschreibung beschrieben.
 ![Control LED](https://github.com/muccc/WomoLIN/blob/master/Doc/pics/controlboad_v2.0_controlled.jpg)
 
-# On Board Bi Relays
+# On Board Bi Relays J315 bis J318
 Auf dem Board befinden sich bereits 4 Bi Relays. D.h. die Ausgänge der Relais können direkt über die Verbindungsstecker J315 bis J318 verwendet werden.
 
 **Was ist der Unterschied zwischen einem Bi Relais und einem normalen Relais?**
@@ -25,6 +25,6 @@ Ein "normales" Relais benötigt für das Schalten IMMER eine Spannung und ein St
 **Zustandsabfrage der Bi Relais**
 Auf dem Controlboard befinden sich Bi Relais mit zwei Wechselkontakten. Für den Anwender steht ein Wechelkontakt zur Verfügung. Der zweite Wechselkontakt wird für das Rücklesen des Relais Zustandes verwendet. Damit ist immer sicher gestellt, dass das Auslesen des jeweiligen Relais Zustandes, dem **tatsächlichen Zustand** des Relais entpricht.
 
-# On Board Ansteuerung externer Relais
+# On Board Ansteuerung externer Relais J319
 Auf dem Board befindet sich ein Treiber zur Ansteuerung von 8 externen Relais. Der verwendete Treiber ist der Baustein MAX4698 von Maxim. Die Ausgänge stehen am Steckverginder J319 zur Verfügung.
 Bei dem MAX4698 handelt es sich um einen Analog Schalter. Dieser Baustein verträgt eine Spannung von ca. 50 Volt und einen Strom von ca. 30 mA. Damit eignen sich die Ausgänge für die Ansteuerung von externen Relais oder auch LED's. 
