@@ -15,7 +15,7 @@ Hier beschreiben wir die Inbetriebnahme des Controlboards (auch MainUnit genannt
 * Ausführen der Testskripte
 
 ## Kommunikation mit dem Controlbus über den PC
-Ihr könnte über den PC über die serielle Schnittstelle, über das Debug Interface, mit dem Controlboard kommunizieren.
+Ihr könnt über den PC, über die serielle Schnittstelle, über das Debug Interface, mit dem Controlboard kommunizieren.
 
 **Einstellung serielle Schnittstelle**
 Der Kommunikationsbus arbeitet mit 115200 8N1.
