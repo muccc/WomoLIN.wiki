@@ -16,5 +16,11 @@ Für die Software steht eine Control LED auf dem Board zur Verfügung. Die Funkt
 ![Control LED](https://github.com/muccc/WomoLIN/blob/master/Doc/pics/controlboad_v2.0_controlled.jpg)
 
 # On Board Bi Relays
-Auf dem Board befinden sich bereits 4 Bi Relays. D.h. die Ausgänge der Relais können direkt über die Verbindungsstecker J315 bis J318 verwendet werden. 
+Auf dem Board befinden sich bereits 4 Bi Relays. D.h. die Ausgänge der Relais können direkt über die Verbindungsstecker J315 bis J318 verwendet werden.
 
+**Was ist der Unterschied zwischen einem Bi Relay und einem normalen Relay?**
+Ein Bi Relay hält seinen Zustand auch bei einem Spannungsausfall. Damit "überlebt" das Bi Relay auch eine Spannungsunterbrechung und einen Neustart des Controlboards ohne Probleme.
+Ein "normales" Relay benötigt für das Schalten IMMER eine Spannung und ein Strom. Sobald die Stromversorgung abbricht, fällt das Relay in seinen Ursprung zurück. 
+
+**Zustandsabfrage der Bi Relays**
+Auf dem Controlboard befinden sich Bi Relays mit zwei Wechselkontakten. Für den Anwender steht ein Wechelkontakt zur Verfügung. Der zweite Wechselkontakt wird für das Rücklesen des Relay Zustandes verwendet. Damit ist immer sicher gestellt, dass das Auslesen des jeweiligen Relay Zustandes, dem **tatsächlichen Zustand** des Relays entpricht.
