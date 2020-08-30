@@ -5,6 +5,7 @@
 Hier beschreiben wir die Inbetriebnahme des Controlboards (auch MainUnit genannt).
 
 ## Checkliste
+* Anleitung zur Firmware ![Firmware Beschreibung](https://github.com/muccc/WomoLIN-Sw-MainUnit/wiki/Firmware-Beschreibung)
 * Controlboard hat Spannung und die Power LED leuchtet, wenn Lötbrücke überbrückt wird
 * Board kann über JTAG programmiert werden
 * Testsoftware "Hello WomoLIN" sendet und Nachricht wird auf PC empfangen (TODO Testsoftware erstellen)
