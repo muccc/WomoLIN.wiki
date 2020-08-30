@@ -1,4 +1,10 @@
-**15.Mai 2020  :** Erste Inbetriebnahme Display Unit mit Display.
+**10.Juli 2020  :** Controlboard 2.0.
+![Controlboard 2.0](https://github.com/muccc/WomoLIN/blob/master/Doc/pics/controlboad_v2.0.jpg)
+
+**10.Juni 2020  :** Beginn Einbau Controlboard in Womo von Jan.
+![Beginn Einbau Controlboard in Womo von Jan](https://github.com/muccc/WomoLIN/blob/master/Doc/pics/controlboard_in_jan_mobil.jpg)
+
+**15.Mai 2020  :** Erstes Displayboard Kleinserie.
 ![Erstes Displayboard Kleinserie](https://github.com/muccc/WomoLIN/blob/master/Doc/pics/erste_displayboard_serie.jpg)
 
 **11.Apr 2020  :** Erste Inbetriebnahme Display Unit mit Display.
