@@ -18,9 +18,13 @@ Für die Software steht eine Control LED auf dem Board zur Verfügung. Die Funkt
 # On Board Bi Relays
 Auf dem Board befinden sich bereits 4 Bi Relays. D.h. die Ausgänge der Relais können direkt über die Verbindungsstecker J315 bis J318 verwendet werden.
 
-**Was ist der Unterschied zwischen einem Bi Relay und einem normalen Relay?**
-Ein Bi Relay hält seinen Zustand auch bei einem Spannungsausfall. Damit "überlebt" das Bi Relay auch eine Spannungsunterbrechung und einen Neustart des Controlboards ohne Probleme.
-Ein "normales" Relay benötigt für das Schalten IMMER eine Spannung und ein Strom. Sobald die Stromversorgung abbricht, fällt das Relay in seinen Ursprung zurück. 
+**Was ist der Unterschied zwischen einem Bi Relais und einem normalen Relais?**
+Ein Bi Relais hält seinen Zustand auch bei einem Spannungsausfall. Damit "überlebt" das Bi Relais auch eine Spannungsunterbrechung und einen Neustart des Controlboards ohne Probleme.
+Ein "normales" Relais benötigt für das Schalten IMMER eine Spannung und ein Strom. Sobald die Stromversorgung abbricht, fällt das Relay in seinen Ursprung zurück. 
 
-**Zustandsabfrage der Bi Relays**
-Auf dem Controlboard befinden sich Bi Relays mit zwei Wechselkontakten. Für den Anwender steht ein Wechelkontakt zur Verfügung. Der zweite Wechselkontakt wird für das Rücklesen des Relay Zustandes verwendet. Damit ist immer sicher gestellt, dass das Auslesen des jeweiligen Relay Zustandes, dem **tatsächlichen Zustand** des Relays entpricht.
+**Zustandsabfrage der Bi Relais**
+Auf dem Controlboard befinden sich Bi Relais mit zwei Wechselkontakten. Für den Anwender steht ein Wechelkontakt zur Verfügung. Der zweite Wechselkontakt wird für das Rücklesen des Relais Zustandes verwendet. Damit ist immer sicher gestellt, dass das Auslesen des jeweiligen Relais Zustandes, dem **tatsächlichen Zustand** des Relais entpricht.
+
+# On Board Ansteuerung externer Relais
+Auf dem Board befindet sich ein Treiber zur Ansteuerung von 8 externen Relais. Der verwendete Treiber ist der Baustein MAX4698 von Maxim. Die Ausgänge stehen am Steckverginder J319 zur Verfügung.
+Bei dem MAX4698 handelt es sich um einen Analog Schalter. Dieser Baustein verträgt eine Spannung von ca. 50 Volt und einen Strom von ca. 30 mA. Damit eignen sich die Ausgänge für die Ansteuerung von externen Relais oder auch LED's. 
