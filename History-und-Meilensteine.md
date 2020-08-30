@@ -1,3 +1,9 @@
+**15.Mai 2020  :** Erste Inbetriebnahme Display Unit mit Display.
+![Erstes Displayboard Kleinserie](https://github.com/muccc/WomoLIN/blob/master/Doc/pics/erste_displayboard_serie.jpg)
+
+**11.Apr 2020  :** Erste Inbetriebnahme Display Unit mit Display.
+![Erstes Displayboard in Betrieb mit Display](https://github.com/muccc/WomoLIN/blob/master/Doc/pics/erstes_displayboard_in_betrieb.jpg)
+
 **19.Mrz 2020  :** Die ersten Hardware für die Display Unit ist angekommen.
 ![Erstes Displayboard](https://github.com/muccc/WomoLIN/blob/master/Doc/pics/erstes_displayboard.jpg)
 
