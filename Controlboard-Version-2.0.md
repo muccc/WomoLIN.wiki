@@ -58,5 +58,5 @@ Auf dem Board befindet sich ein Treiber zur Ansteuerung von 8 externen Relais. D
 Bei dem MAX4698 handelt es sich um einen Analog Schalter. Dieser Baustein verträgt eine Spannung von ca. 50 Volt und einen Strom von ca. 30 mA. Damit eignen sich die Ausgänge für die Ansteuerung von externen Relais oder auch LED's. 
 
 # On Board / externes Sensorboard
-Auf dem Board wurde der Umweltsensor BM860 von Bosch integriert. Über den Sensor können Temperatur, Luftfeuchtigkeit und Luftdruck abgefragt werden. Da das Controlboard im Womo versteckt wird, besteht die Möglichkeit, den Sensor vom Controlboard, über vorgesehene Schlitze, zu trennen.
+Auf dem Board wurde der Umweltsensor BM680 von Bosch integriert. Über den Sensor können Temperatur, Luftfeuchtigkeit und Luftdruck abgefragt werden. Da das Controlboard im Womo versteckt wird, besteht die Möglichkeit, den Sensor vom Controlboard, über vorgesehene Schlitze, zu trennen.
 ![Abgetrenntes Sensorboard](https://github.com/muccc/WomoLIN/blob/master/Doc/pics/control_sensorboard_cutted.jpg)
