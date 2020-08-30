@@ -1,3 +1,6 @@
+**10.Aug 2020  :** Inbetriebnahme Controlboard 2.0.
+![Inbetriebnahme Controlboard 2.0](https://github.com/muccc/WomoLIN/blob/master/Doc/pics/controlboard_2.0_erste_inbetriebnahme.jpg)
+
 **10.Juli 2020  :** Controlboard 2.0.
 ![Controlboard 2.0](https://github.com/muccc/WomoLIN/blob/master/Doc/pics/controlboad_v2.0.jpg)
 
