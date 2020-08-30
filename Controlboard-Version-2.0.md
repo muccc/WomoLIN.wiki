@@ -14,3 +14,7 @@ Auf dem Board gibt es die LED D2, die direkt an die Spannung 3,3 Volt angeschlos
 ## Control LED
 Für die Software steht eine Control LED auf dem Board zur Verfügung. Die Funktion der Control LED ist Firmware und wird auch in der Firmware Beschreibung beschrieben.
 ![Control LED](https://github.com/muccc/WomoLIN/blob/master/Doc/pics/controlboad_v2.0_controlled.jpg)
+
+# On Board Bi Relays
+Auf dem Board befinden sich bereits 4 Bi Relays. D.h. die Ausgänge der Relais können direkt über die Verbindungsstecker J315 bis J318 verwendet werden. 
+
