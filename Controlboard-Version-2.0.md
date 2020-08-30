@@ -4,7 +4,7 @@
 # Inbetriebnahme
 Hier beschreiben wir die Inbetriebnahme des Controlboards (auch MainUnit genannt).
 
-## Spannungsanschluss
+## Spannungsanschluss DC IN / J300
 Als erstes müsst Ihr das Board mit Spannung versorgen. Dies erfolgt über den Steckverbinder J300 auf dem Board. Auf dem Videokanal von WomoLIN könnte Ihr auch ein Video dazu sehen. Ein Unterschied zum Video besteht in der Stromaufnahme. Das Controlboard 2.0 verbraucht deutlich weniger Ruhestrom, als das erste Controlboard in dem Video.
 
 **Betriebsspannungs LED (rot)**
