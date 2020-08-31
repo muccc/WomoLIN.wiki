@@ -56,6 +56,7 @@ Auf dem Controlboard befinden sich Bi Relais mit zwei Wechselkontakten. Für den
 # On Board Ansteuerung externer Relais J319
 Auf dem Board befindet sich ein Treiber zur Ansteuerung von 8 externen Relais. Der verwendete Treiber ist der Baustein MAX4896 von Maxim. Die Ausgänge stehen am Steckverginder J319 zur Verfügung.
 Bei dem MAX4896 handelt es sich um einen Relay Treiber mit 8 Open Drain Ausgängen. Dieser Baustein verträgt eine Spannung von bis zu 50 Volt und einen Strom von ca. 200 mA (wenn alle Ausgänge verwendet werden).
+
 **Was ist Open Drain**
 
 Open Drain bedeutet, dass die Ausgänge entweder hochohmig sind oder gegen Masse durchschalten. Um die Ausgänge zu testen, kann daher eine Widerstandsmessung gegen Masse durchgeführt werden. Es kann aber auch eine LED zur Anzeige verwendet werden. 
