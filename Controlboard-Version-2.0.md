@@ -54,8 +54,10 @@ Ein "normales" Relais benötigt für das Schalten IMMER eine Spannung und ein St
 Auf dem Controlboard befinden sich Bi Relais mit zwei Wechselkontakten. Für den Anwender steht ein Wechelkontakt zur Verfügung. Der zweite Wechselkontakt wird für das Rücklesen des Relais Zustandes verwendet. Damit ist immer sicher gestellt, dass das Auslesen des jeweiligen Relais Zustandes, dem **tatsächlichen Zustand** des Relais entpricht.
 
 # On Board Ansteuerung externer Relais J319
-Auf dem Board befindet sich ein Treiber zur Ansteuerung von 8 externen Relais. Der verwendete Treiber ist der Baustein MAX4698 von Maxim. Die Ausgänge stehen am Steckverginder J319 zur Verfügung.
-Bei dem MAX4698 handelt es sich um einen Analog Schalter. Dieser Baustein verträgt eine Spannung von ca. 50 Volt und einen Strom von ca. 30 mA. Damit eignen sich die Ausgänge für die Ansteuerung von externen Relais oder auch LED's. 
+Auf dem Board befindet sich ein Treiber zur Ansteuerung von 8 externen Relais. Der verwendete Treiber ist der Baustein MAX4896 von Maxim. Die Ausgänge stehen am Steckverginder J319 zur Verfügung.
+Bei dem MAX4896 handelt es sich um einen Relay Treiber mit 8 Open Drain Ausgängen. Dieser Baustein verträgt eine Spannung von bis zu 50 Volt und einen Strom von ca. 200 mA (wenn alle Ausgänge verwendet werden).
+**Was ist Open Drain**
+Open Drain bedeutet, dass die Ausgänge entweder hochohmig sind oder gegen Masse durchschalten. Um die Ausgänge zu testen, kann daher eine Widerstandsmessung gegen Masse durchgeführt werden. Es kann aber auch eine LED zur Anzeige verwendet werden. Die Schaltung wäre dann 12V-R1.5k-LED-PortPin.
 
 # On Board / externes Sensorboard
 Auf dem Board wurde der Umweltsensor BM680 von Bosch integriert. Über den Sensor können Temperatur, Luftfeuchtigkeit und Luftdruck abgefragt werden. Da das Controlboard im Womo versteckt wird, besteht die Möglichkeit, den Sensor vom Controlboard, über vorgesehene Schlitze, zu trennen.
