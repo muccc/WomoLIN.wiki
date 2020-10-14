@@ -69,10 +69,10 @@ Auf dem Board wurde der Umweltsensor BM680 von Bosch integriert. Über den Senso
 
 **Für die nächste Version zu ändernde Dinge und erkannte Fehler**
 
--ESP 32 Footprint korrigieren, jetzt ist es noch ein ESP 8266 12f
--nRF8001 Modul abgekündigt, mit ESP32 realisieren ?
--LAN Anschluss für ESP32
--Evtl 6 Lagen Aufbau und Masse Fläche oben mit Schirmdeckel für die CPU
--Umstellen auf Polyfuse da Sicherungshalter wackelig
--Raspberry Steckplatz ändern, keine Stecker mehr drunter.
--LTE Modem ?
+* ESP 32 Footprint korrigieren, jetzt ist es noch ein ESP 8266 12f
+* nRF8001 Modul abgekündigt, mit ESP32 realisieren ?
+* LAN Anschluss für ESP32
+* Evtl 6 Lagen Aufbau und Masse Fläche oben mit Schirmdeckel für die CPU
+* Umstellen auf Polyfuse da Sicherungshalter wackelig
+* Raspberry Steckplatz ändern, keine Stecker mehr drunter.
+* LTE Modem ?
