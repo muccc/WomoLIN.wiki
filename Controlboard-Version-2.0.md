@@ -66,3 +66,13 @@ Die Schaltung wäre dann 12V-R1.5k-LED-PortPin.
 # On Board / externes Sensorboard
 Auf dem Board wurde der Umweltsensor BM680 von Bosch integriert. Über den Sensor können Temperatur, Luftfeuchtigkeit und Luftdruck abgefragt werden. Da das Controlboard im Womo versteckt wird, besteht die Möglichkeit, den Sensor vom Controlboard, über vorgesehene Schlitze, zu trennen.
 ![Abgetrenntes Sensorboard](https://github.com/muccc/WomoLIN/blob/master/Doc/pics/control_sensorboard_cutted.jpg)
+
+**Für die nächste Version zu ändernde Dinge und erkannte Fehler**
+
+-ESP 32 Footprint korrigieren, jetzt ist es noch ein ESP 8266 12f
+-nRF8001 Modul abgekündigt, mit ESP32 realisieren ?
+-LAN Anschluss für ESP32
+-Evtl 6 Lagen Aufbau und Masse Fläche oben mit Schirmdeckel für die CPU
+-Umstellen auf Polyfuse da Sicherungshalter wackelig
+-Raspberry Steckplatz ändern, keine Stecker mehr drunter.
+-LTE Modem ?
