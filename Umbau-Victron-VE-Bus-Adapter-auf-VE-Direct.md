@@ -1,4 +1,4 @@
-** Um VE-Bus Komponenten anzusteuern, benötigt man den VE-Bus Adapter MK3, dieser hat jedoch einen USB Anschluss. Da dieser jedoch nur USB Uart drinnen, so das dieser VE Direct Umbaubar ist. **
+** Um VE-Bus Komponenten anzusteuern, benötigt man den VE-Bus Adapter MK3, dieser hat jedoch einen USB Anschluss. Da der USB Teil nur aus einen Uart besteht, ist dieser VE Direct Pinout umbaubar. **
 
 * Gehäuse mit einem kleinem Schlitzschraubendreher vorsichtig aufhebeln..
 * Platine heraus nehmen.
@@ -12,3 +12,4 @@
 * zugentlastung mit Kabelbinder durch die 2 Platinen Löcher
 * Gehäuse wieder zusammen bauen
 * Die galvanische Trennung erfolgt wie bei den VE Direct Geräten auf der WomoLin Platine
+* Es natürlich das MK3 Protokoll zu benutzen.
