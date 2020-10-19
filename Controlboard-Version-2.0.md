@@ -76,3 +76,8 @@ Auf dem Board wurde der Umweltsensor BM680 von Bosch integriert. Über den Senso
 * Umstellen auf Polyfuse da Sicherungshalter wackelig
 * Raspberry Steckplatz ändern, keine Stecker mehr drunter.
 * LTE Modem ?
+
+** Bugs **
+* Pinout der VE-Direct Ports vertauscht und TVS Diode falsch, es werden dir TX/RX Pins auf beiden Seiten verbunden, es entsteht eine Loop auf beiden Seiten, es geht aber auch nix kaputt.
+
+
