@@ -12,4 +12,4 @@
 * zugentlastung mit Kabelbinder durch die 2 Platinen Löcher
 * Gehäuse wieder zusammen bauen
 * Die galvanische Trennung erfolgt wie bei den VE Direct Geräten auf der WomoLin Platine
-* Es natürlich das MK3 Protokoll zu benutzen.
+* Es ist natürlich das MK3 Protokoll zu benutzen.
