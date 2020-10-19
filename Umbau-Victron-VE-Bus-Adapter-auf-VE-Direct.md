@@ -11,4 +11,4 @@
 * Pin 4 U8 - Pin 1 JST GND (schwarz)
 * zugentlastung mit Kabelbinder durch die 2 Platinen Löcher
 * Gehäuse wieder zusammen bauen
-* Die galvanische Trennung erfolgt wie bein den VE Direct Boards auf der WomoLin Platine
+* Die galvanische Trennung erfolgt wie bei den VE Direct Geräten auf der WomoLin Platine
